@@ -1,24 +1,24 @@
 # Linguistic Structure
 
-## About this project
+## About
 
-This repository contains my work for Lab 3, where I explored some basic concepts in Natural Language Processing (NLP) using Python and spaCy.
+This repository contains my work for Lab 3, which focuses on exploring linguistic structure using Python and spaCy.
 
-The main purpose of this lab was to understand how a computer processes sentences, identifies different types of words, finds relationships between words, and recognizes names such as people, organizations, and locations.
+In this lab, I worked with text data to understand how NLP can identify different types of words, recognize relationships between words, and find named entities such as people, organizations, and locations.
 
-## What I worked on
+## What I did
 
-During this lab, I worked on the following tasks:
+The lab covered a few main areas:
 
-- Used spaCy to identify parts of speech (POS) in sentences.
-- Explored dependency parsing to understand how words are connected in a sentence.
-- Tried two approaches to Named Entity Recognition (NER).
-- Compared a dictionary-based method with spaCy's pretrained model.
-- Evaluated the results using precision, recall, and F1-score.
-- Added a new entity to the dictionary and checked whether it improved the results.
-- Looked at how pronouns can refer to people mentioned in previous sentences.
+- Part-of-speech (POS) tagging
+- Dependency parsing
+- Named Entity Recognition (NER)
+- Comparing dictionary-based NER with a pretrained spaCy model
+- Evaluating predictions using precision, recall, and F1-score
+- Changing dictionary rules and checking how the results improved
+- Looking at how pronouns can refer to people mentioned in earlier sentences
 
-## Tools and Libraries
+## Tools used
 
 - Python
 - spaCy
@@ -26,63 +26,51 @@ During this lab, I worked on the following tasks:
 - NumPy
 - Jupyter Notebook
 
-## Project Files
+## Files in this repository
 
-```text
-Linguistic-Structure/
-│
-├── Lab_3.ipynb
-├── README.md
-├── requirements.txt
-├── lab_utils.py
-│
-├── data/
-│   └── ner_examples.json
-│
-└── results/
-    ├── lab03_pos_dependencies.csv
-    ├── lab03_dependency_original.html
-    ├── lab03_dependency_changed.html
-    ├── lab03_ner_metrics.csv
-    ├── lab03_ner_predictions.csv
-    ├── lab03_rule_change.csv
-    ├── lab03_rule_comparison.csv
-    └── lab03_changed_predictions.csv
-```
+| File | Description |
+|---|---|
+| `Linguistic_Analysis.ipynb` | Main notebook containing the lab work |
+| `ner_examples.json` | Example sentences and their reference entity labels |
+| `lab_utils.py` | Helper functions used in the lab |
+| `lab03_pos_dependencies.csv` | POS and dependency parsing results |
+| `lab03_dependency_original.html` | Dependency diagram for the original sentence |
+| `lab03_dependency_changed.html` | Dependency diagram for the changed sentence |
+| `lab03_ner_metrics.csv` | NER evaluation results |
+| `lab03_ner_predictions.csv` | NER predictions and error analysis |
+| `lab03_rule_change.csv` | The dictionary rule I added |
+| `lab03_rule_comparison.csv` | Performance before and after the rule change |
+| `lab03_changed_predictions.csv` | Predictions after changing the dictionary rule |
 
-## What I learned
+## Results
 
-One of the main things I learned was the difference between dictionary-based NER and a pretrained NER model.
+I compared two approaches to Named Entity Recognition: a dictionary-based method and spaCy's pretrained model.
 
-The dictionary method only recognizes names that have already been added to its rules. Because of this, it missed several entities in the examples.
-
-The spaCy model performed better in my experiment, although it also made some mistakes.
-
-I also tried adding "Stanford University" to the dictionary with the label ORG. After making this change, the F1-score improved from 0.467 to 0.516.
-
-Here is the comparison:
+The results were:
 
 | Method | Precision | Recall | F1-score |
 |---|---:|---:|---:|
-| Dictionary (before change) | 0.778 | 0.333 | 0.467 |
+| Dictionary before change | 0.778 | 0.333 | 0.467 |
 | spaCy model | 0.905 | 0.905 | 0.905 |
-| Dictionary (after change) | 0.800 | 0.381 | 0.516 |
+| Dictionary after change | 0.800 | 0.381 | 0.516 |
 
-These results helped me understand why a dictionary-based approach can be limited when it comes to recognizing names that were not included beforehand.
+The spaCy model performed better on the examples used in this lab. I also added "Stanford University" to the dictionary with the label ORG. This improved the dictionary method's F1-score from 0.467 to 0.516.
 
-## How to Run
+This experiment showed me that a dictionary can work for names that are already included in its rules, but it can miss many other names. A pretrained model can recognize more entities, although it can still make mistakes.
 
-First, clone the repository:
+## How to run the notebook
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/Linguistic-Structure.git
 cd Linguistic-Structure
 ```
 
-Install the required libraries:
+Install the required packages:
 
 ```bash
-pip install -r requirements.txt
+pip install numpy pandas spacy jupyter
 ```
 
 Download the English spaCy model:
@@ -97,11 +85,11 @@ Start Jupyter Notebook:
 jupyter notebook
 ```
 
-Then open `Lab_3.ipynb` and run the cells.
+Open `Linguistic_Analysis.ipynb` and run the cells.
 
-## Dataset
+## Dataset note
 
-The examples used for NER in this lab were created for learning and testing purposes. They are small synthetic examples, not a real-world dataset.
+The NER examples in this lab are small, manually created examples for learning purposes. They are not a real-world dataset or a benchmark.
 
 ## Author
 
