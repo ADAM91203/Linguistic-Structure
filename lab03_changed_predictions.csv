@@ -1,0 +1,11 @@
+﻿method,id,text,reference,prediction,false_positive,false_negative
+Changed dictionary,N01,Alice visited London.,Alice [PERSON] (0:5); London [GPE] (14:20),Alice [PERSON] (0:5); London [GPE] (14:20),(none),(none)
+Changed dictionary,N02,Microsoft hired David in Seattle.,Microsoft [ORG] (0:9); David [PERSON] (16:21); Seattle [GPE] (25:32),Microsoft [ORG] (0:9),(none),David [PERSON] (16:21); Seattle [GPE] (25:32)
+Changed dictionary,N03,Sarah works for Apple in New York.,Sarah [PERSON] (0:5); Apple [ORG] (16:21); New York [GPE] (25:33),Apple [ORG] (16:21); New York [GPE] (25:33),(none),Sarah [PERSON] (0:5)
+Changed dictionary,N04,Jordan moved to Paris.,Jordan [PERSON] (0:6); Paris [GPE] (16:21),Jordan [PERSON] (0:6),(none),Paris [GPE] (16:21)
+Changed dictionary,N05,Amazon opened an office in Berlin.,Amazon [ORG] (0:6); Berlin [GPE] (27:33),(none),(none),Amazon [ORG] (0:6); Berlin [GPE] (27:33)
+Changed dictionary,N06,"Apple makes phones, but an apple is a fruit.",Apple [ORG] (0:5),Apple [ORG] (0:5),(none),(none)
+Changed dictionary,N07,Dr. Maya Chen joined Stanford University in California.,Maya Chen [PERSON] (4:13); Stanford University [ORG] (21:40); California [GPE] (44:54),Stanford University [ORG] (21:40),(none),Maya Chen [PERSON] (4:13); California [GPE] (44:54)
+Changed dictionary,N08,New York University welcomed Emma Wilson.,New York University [ORG] (0:19); Emma Wilson [PERSON] (29:40),New York [GPE] (0:8),New York [GPE] (0:8),New York University [ORG] (0:19); Emma Wilson [PERSON] (29:40)
+Changed dictionary,N09,Jordan is a country in the Middle East.,Jordan [GPE] (0:6),Jordan [PERSON] (0:6),Jordan [PERSON] (0:6),Jordan [GPE] (0:6)
+Changed dictionary,N10,The team travelled from london to paris.,london [GPE] (24:30); paris [GPE] (34:39),(none),(none),london [GPE] (24:30); paris [GPE] (34:39)

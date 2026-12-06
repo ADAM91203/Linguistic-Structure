@@ -1,0 +1,171 @@
+{
+  "description": "Hand-authored synthetic teaching examples. Not sampled from a real-world corpus. Gold labels cover PERSON, ORG and GPE only. N10 deliberately uses lowercase place names. This is a visible practice set, not a held-out benchmark.",
+  "label_notes": "PERSON: a person; ORG: an organization; GPE: a country, city or state. Middle East is LOC and is outside the evaluation label set.",
+  "examples": [
+    {
+      "id": "N01",
+      "text": "Alice visited London.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 5,
+          "label": "PERSON"
+        },
+        {
+          "start": 14,
+          "end": 20,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "text": "Microsoft hired David in Seattle.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 9,
+          "label": "ORG"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "label": "PERSON"
+        },
+        {
+          "start": 25,
+          "end": 32,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "text": "Sarah works for Apple in New York.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 5,
+          "label": "PERSON"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "label": "ORG"
+        },
+        {
+          "start": 25,
+          "end": 33,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "text": "Jordan moved to Paris.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 6,
+          "label": "PERSON"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N05",
+      "text": "Amazon opened an office in Berlin.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 6,
+          "label": "ORG"
+        },
+        {
+          "start": 27,
+          "end": 33,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N06",
+      "text": "Apple makes phones, but an apple is a fruit.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 5,
+          "label": "ORG"
+        }
+      ]
+    },
+    {
+      "id": "N07",
+      "text": "Dr. Maya Chen joined Stanford University in California.",
+      "entities": [
+        {
+          "start": 4,
+          "end": 13,
+          "label": "PERSON"
+        },
+        {
+          "start": 21,
+          "end": 40,
+          "label": "ORG"
+        },
+        {
+          "start": 44,
+          "end": 54,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N08",
+      "text": "New York University welcomed Emma Wilson.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 19,
+          "label": "ORG"
+        },
+        {
+          "start": 29,
+          "end": 40,
+          "label": "PERSON"
+        }
+      ]
+    },
+    {
+      "id": "N09",
+      "text": "Jordan is a country in the Middle East.",
+      "entities": [
+        {
+          "start": 0,
+          "end": 6,
+          "label": "GPE"
+        }
+      ]
+    },
+    {
+      "id": "N10",
+      "text": "The team travelled from london to paris.",
+      "entities": [
+        {
+          "start": 24,
+          "end": 30,
+          "label": "GPE"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "label": "GPE"
+        }
+      ]
+    }
+  ]
+}

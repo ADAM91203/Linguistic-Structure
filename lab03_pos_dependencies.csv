@@ -1,0 +1,9 @@
+﻿token,POS,dependency,head
+The,DET,det,teacher
+teacher,NOUN,nsubj,gave
+gave,VERB,ROOT,gave
+the,DET,det,student
+student,NOUN,dative,gave
+a,DET,det,book
+book,NOUN,dobj,gave
+.,PUNCT,punct,gave
